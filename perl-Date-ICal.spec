@@ -7,13 +7,13 @@
 Summary:	Date::ICal - Perl extension for ICalendar date objects
 Summary(pl.UTF-8):	Date::ICal - rozszerzenie Perla o obiekty czasu ICalendar
 Name:		perl-Date-ICal
-Version:	1.72
-Release:	6
+Version:	2.682
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	69e10541f5da09fc0f53474073da6744
+# Source0-md5:	43927d298916b8813048e3f377dac34c
 URL:		http://search.cpan.org/dist/Date-ICal/
 BuildRequires:	perl-Date-Leapyear >= 1.03
 BuildRequires:	perl-Test-Simple >= 0.19
